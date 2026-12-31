@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.github/
+*.log
+students.json
+students.csv
